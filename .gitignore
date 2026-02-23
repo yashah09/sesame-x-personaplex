@@ -183,3 +183,8 @@ mlx-trace.json
 # Include everything in assets
 !assets/
 !assets/**
+
+# Local dev certs
+client/cert.pem
+client/key.pem
+
